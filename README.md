@@ -61,11 +61,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
+| [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
 ## Dynamic Programming
 |  |
 | ------- |
