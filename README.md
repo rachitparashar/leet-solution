@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/rachitparashar/leet-solution/tree/master/0316-remove-duplicate-letters) |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
 | [0412-fizz-buzz](https://github.com/rachitparashar/leet-solution/tree/master/0412-fizz-buzz) |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rachitparashar/leet-solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rachitparashar/leet-solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0675-cut-off-trees-for-golf-event](https://github.com/rachitparashar/leet-solution/tree/master/0675-cut-off-trees-for-golf-event) |
 ## Binary Tree
 |  |
@@ -91,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rachitparashar/leet-solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
 | [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -187,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0729-my-calendar-i](https://github.com/rachitparashar/leet-solution/tree/master/0729-my-calendar-i) |
 ## Segment Tree
 |  |
@@ -236,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 <!---LeetCode Topics End-->
