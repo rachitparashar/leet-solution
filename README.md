@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rachitparashar/leet-solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rachitparashar/leet-solution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/rachitparashar/leet-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rachitparashar/leet-solution/tree/master/0242-valid-anagram) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/rachitparashar/leet-solution/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rachitparashar/leet-solution/tree/master/0786-k-th-smallest-prime-fraction) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rachitparashar/leet-solution/tree/master/0242-valid-anagram) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [0697-degree-of-an-array](https://github.com/rachitparashar/leet-solution/tree/master/0697-degree-of-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Memoization
 |  |
 | ------- |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/rachitparashar/leet-solution/tree/master/0316-remove-duplicate-letters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -246,4 +250,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
