@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/rachitparashar/leet-solution/tree/master/0227-basic-calculator-ii) |
 | [0258-add-digits](https://github.com/rachitparashar/leet-solution/tree/master/0258-add-digits) |
 | [0273-integer-to-english-words](https://github.com/rachitparashar/leet-solution/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/rachitparashar/leet-solution/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/rachitparashar/leet-solution/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/rachitparashar/leet-solution/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/0509-fibonacci-number) |
@@ -254,4 +255,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rachitparashar/leet-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
