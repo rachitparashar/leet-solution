@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/rachitparashar/leet-solution/tree/master/0396-rotate-function) |
 | [0412-fizz-buzz](https://github.com/rachitparashar/leet-solution/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/1137-n-th-tribonacci-number) |
 ## String
 |  |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/rachitparashar/leet-solution/tree/master/0437-path-sum-iii) |
 | [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
+| [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/rachitparashar/leet-solution/tree/master/0226-invert-binary-tree) |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
 | [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
+| [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 | [0675-cut-off-trees-for-golf-event](https://github.com/rachitparashar/leet-solution/tree/master/0675-cut-off-trees-for-golf-event) |
 ## Binary Tree
 |  |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 ## Bitmask
 |  |
