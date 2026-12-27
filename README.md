@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/1137-n-th-tribonacci-number) |
+| [3894-traffic-signal-color](https://github.com/rachitparashar/leet-solution/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rachitparashar/leet-solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rachitparashar/leet-solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/rachitparashar/leet-solution/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/rachitparashar/leet-solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/rachitparashar/leet-solution/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/rachitparashar/leet-solution/tree/master/0412-fizz-buzz) |
 | [3842-toggle-light-bulbs](https://github.com/rachitparashar/leet-solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/rachitparashar/leet-solution/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
