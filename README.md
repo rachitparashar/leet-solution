@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/0509-fibonacci-number) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [1137-n-th-tribonacci-number](https://github.com/rachitparashar/leet-solution/tree/master/1137-n-th-tribonacci-number) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Backtracking
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0719-find-k-th-smallest-pair-distance](https://github.com/rachitparashar/leet-solution/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0729-my-calendar-i](https://github.com/rachitparashar/leet-solution/tree/master/0729-my-calendar-i) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/rachitparashar/leet-solution/tree/master/0786-k-th-smallest-prime-fraction) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/rachitparashar/leet-solution/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
@@ -234,10 +236,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/rachitparashar/leet-solution/tree/master/0672-bulb-switcher-ii) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
 | ------- |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Union-Find
 |  |
 | ------- |
@@ -246,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/rachitparashar/leet-solution/tree/master/0399-evaluate-division) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
@@ -270,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rachitparashar/leet-solution/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rachitparashar/leet-solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
