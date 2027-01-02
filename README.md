@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/rachitparashar/leet-solution/tree/master/0449-serialize-and-deserialize-bst) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/rachitparashar/leet-solution/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rachitparashar/leet-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rachitparashar/leet-solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rachitparashar/leet-solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rachitparashar/leet-solution/tree/master/0242-valid-anagram) |
 | [0691-stickers-to-spell-word](https://github.com/rachitparashar/leet-solution/tree/master/0691-stickers-to-spell-word) |
 | [0697-degree-of-an-array](https://github.com/rachitparashar/leet-solution/tree/master/0697-degree-of-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rachitparashar/leet-solution/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rachitparashar/leet-solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rachitparashar/leet-solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/rachitparashar/leet-solution/tree/master/3842-toggle-light-bulbs) |
